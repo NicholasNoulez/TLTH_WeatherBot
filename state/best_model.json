@@ -1,74 +1,74 @@
 {
-  "best": "meteofrance_seamless",
-  "best_name": "Meteo-France ARPEGE",
+  "best": "ecmwf_ifs025",
+  "best_name": "ECMWF IFS",
   "ranking": [
-    {
-      "model": "meteofrance_seamless",
-      "name": "Meteo-France ARPEGE",
-      "score": 2.475,
-      "overall": {
-        "blocks": 2924,
-        "days": 731,
-        "ets_rain_2mm": 0.20783844468047918,
-        "ets_heavy_10mm": 0.16862123613312205,
-        "rain_freq_bias": 0.5995370370370371,
-        "gust_mae_kmh": 5.293228454172366,
-        "gust_bias_kmh": 0.31607387140902865
-      },
-      "season": {
-        "blocks": 740,
-        "days": 185,
-        "ets_rain_2mm": 0.3491566265060241,
-        "ets_heavy_10mm": 0.12859161563824775,
-        "rain_freq_bias": 0.8791208791208791,
-        "gust_mae_kmh": 3.9264864864864863,
-        "gust_bias_kmh": -0.8081081081081081
-      }
-    },
     {
       "model": "ecmwf_ifs025",
       "name": "ECMWF IFS",
-      "score": 2.85,
+      "score": 2.225,
       "overall": {
         "blocks": 2924,
         "days": 731,
-        "ets_rain_2mm": 0.2465769211533987,
-        "ets_heavy_10mm": 0.11121018075707223,
-        "rain_freq_bias": 1.1574074074074074,
-        "gust_mae_kmh": 4.292175438596492,
-        "gust_bias_kmh": 2.758771929824561
+        "ets_rain_2mm": 0.2506808055807406,
+        "ets_heavy_10mm": 0.12001669797537048,
+        "rain_freq_bias": 1.1655172413793105,
+        "gust_mae_kmh": 4.280335157318742,
+        "gust_bias_kmh": 2.7336183310533517
       },
       "season": {
         "blocks": 740,
         "days": 185,
-        "ets_rain_2mm": 0.29855473280399675,
-        "ets_heavy_10mm": 0.07306889352818371,
-        "rain_freq_bias": 0.967032967032967,
-        "gust_mae_kmh": 3.984834834834835,
-        "gust_bias_kmh": 2.5902402402402402
+        "ets_rain_2mm": 0.40390811765928697,
+        "ets_heavy_10mm": 0.1402013942680093,
+        "rain_freq_bias": 1.1388888888888888,
+        "gust_mae_kmh": 4.094189189189189,
+        "gust_bias_kmh": 3.0485135135135137
+      }
+    },
+    {
+      "model": "meteofrance_seamless",
+      "name": "Meteo-France ARPEGE",
+      "score": 2.825,
+      "overall": {
+        "blocks": 2924,
+        "days": 731,
+        "ets_rain_2mm": 0.21054483089288054,
+        "ets_heavy_10mm": 0.1769475581463977,
+        "rain_freq_bias": 0.6137931034482759,
+        "gust_mae_kmh": 5.321135430916553,
+        "gust_bias_kmh": 0.2617647058823529
+      },
+      "season": {
+        "blocks": 740,
+        "days": 185,
+        "ets_rain_2mm": 0.3794722719141324,
+        "ets_heavy_10mm": 0.17818361303060218,
+        "rain_freq_bias": 0.9444444444444444,
+        "gust_mae_kmh": 4.286756756756757,
+        "gust_bias_kmh": 0.30945945945945946
       }
     },
     {
       "model": "icon_seamless",
       "name": "DWD ICON",
-      "score": 2.95,
+      "score": 3.625,
       "overall": {
         "blocks": 2924,
         "days": 731,
-        "ets_rain_2mm": 0.26975228105529214,
-        "ets_heavy_10mm": 0.18281054777405142,
-        "rain_freq_bias": 1.2314814814814814,
-        "gust_mae_kmh": 5.974589603283174,
-        "gust_bias_kmh": -3.9068057455540357
+        "ets_rain_2mm": 0.271276094378296,
+        "ets_heavy_10mm": 0.16657031827086746,
+        "rain_freq_bias": 1.2482758620689656,
+        "gust_mae_kmh": 5.971751025991793,
+        "gust_bias_kmh": -3.9257181942544457
       },
       "season": {
         "blocks": 740,
         "days": 185,
-        "ets_rain_2mm": 0.31569782884575653,
-        "ets_heavy_10mm": 0.23127392017495896,
-        "rain_freq_bias": 1.3076923076923077,
-        "gust_mae_kmh": 5.839189189189189,
-        "gust_bias_kmh": -3.924324324324324
+        "ets_rain_2mm": 0.3878471874059962,
+        "ets_heavy_10mm": 0.12203389830508475,
+        "rain_freq_bias": 1.1944444444444444,
+        "gust_mae_kmh": 6.0275675675675675,
+        "gust_bias_kmh": -4.341081081081081
       }
     },
     {
@@ -78,133 +78,133 @@
       "overall": {
         "blocks": 2924,
         "days": 731,
-        "ets_rain_2mm": 0.2281124993255898,
-        "ets_heavy_10mm": 0.10601001669449082,
-        "rain_freq_bias": 0.7291666666666666,
-        "gust_mae_kmh": 4.168091655266758,
-        "gust_bias_kmh": 0.29162106703146373
+        "ets_rain_2mm": 0.2329893160793677,
+        "ets_heavy_10mm": 0.10598398446978888,
+        "rain_freq_bias": 0.7333333333333333,
+        "gust_mae_kmh": 4.152530779753762,
+        "gust_bias_kmh": 0.14240766073871405
       },
       "season": {
         "blocks": 740,
         "days": 185,
-        "ets_rain_2mm": 0.25004524340954337,
-        "ets_heavy_10mm": 0.05692438402718777,
-        "rain_freq_bias": 0.7142857142857143,
-        "gust_mae_kmh": 4.371621621621622,
-        "gust_bias_kmh": 1.6256756756756756
+        "ets_rain_2mm": 0.26603944683745184,
+        "ets_heavy_10mm": -0.0010822510822510825,
+        "rain_freq_bias": 0.75,
+        "gust_mae_kmh": 4.550945945945946,
+        "gust_bias_kmh": 2.1455405405405408
       }
     },
     {
       "model": "ecmwf_aifs025_single",
       "name": "ECMWF AIFS (AI)",
-      "score": 4.7,
+      "score": 4.3,
       "overall": {
-        "blocks": 2462,
-        "days": 616,
-        "ets_rain_2mm": 0.2864498671230091,
-        "ets_heavy_10mm": 0.1811471364504431,
-        "rain_freq_bias": 1.2171837708830548,
+        "blocks": 2586,
+        "days": 646,
+        "ets_rain_2mm": 0.2904764463000199,
+        "ets_heavy_10mm": 0.17203842049092852,
+        "rain_freq_bias": 1.2106481481481481,
         "gust_mae_kmh": null,
         "gust_bias_kmh": null
       },
       "season": {
         "blocks": 468,
         "days": 117,
-        "ets_rain_2mm": 0.26887519260400616,
-        "ets_heavy_10mm": 0.10920770877944326,
-        "rain_freq_bias": 0.9113924050632911,
+        "ets_rain_2mm": 0.5003371544167229,
+        "ets_heavy_10mm": 0.0,
+        "rain_freq_bias": 0.8484848484848485,
         "gust_mae_kmh": null,
         "gust_bias_kmh": null
-      }
-    },
-    {
-      "model": "gem_seamless",
-      "name": "Canada GEM",
-      "score": 6.225,
-      "overall": {
-        "blocks": 2924,
-        "days": 731,
-        "ets_rain_2mm": 0.17473741118319433,
-        "ets_heavy_10mm": 0.08214230351883428,
-        "rain_freq_bias": 0.9050925925925926,
-        "gust_mae_kmh": 6.250547195622435,
-        "gust_bias_kmh": -3.2231874145006842
-      },
-      "season": {
-        "blocks": 740,
-        "days": 185,
-        "ets_rain_2mm": 0.1995632108125927,
-        "ets_heavy_10mm": 0.07146753955264593,
-        "rain_freq_bias": 0.967032967032967,
-        "gust_mae_kmh": 5.367162162162162,
-        "gust_bias_kmh": -3.4314864864864867
-      }
-    },
-    {
-      "model": "cma_grapes_global",
-      "name": "CMA GRAPES",
-      "score": 6.75,
-      "overall": {
-        "blocks": 2712,
-        "days": 678,
-        "ets_rain_2mm": 0.1560569147302692,
-        "ets_heavy_10mm": 0.08695030389703254,
-        "rain_freq_bias": 1.733695652173913,
-        "gust_mae_kmh": 6.810619469026549,
-        "gust_bias_kmh": 5.414233038348082
-      },
-      "season": {
-        "blocks": 646,
-        "days": 162,
-        "ets_rain_2mm": 0.24801612651363514,
-        "ets_heavy_10mm": 0.03202846975088968,
-        "rain_freq_bias": 1.3692307692307693,
-        "gust_mae_kmh": 5.836842105263158,
-        "gust_bias_kmh": 4.629411764705882
       }
     },
     {
       "model": "gfs_seamless",
       "name": "NOAA GFS",
-      "score": 7.0,
+      "score": 6.575,
       "overall": {
         "blocks": 2924,
         "days": 731,
-        "ets_rain_2mm": 0.1982018165322786,
-        "ets_heavy_10mm": 0.1089686164510302,
-        "rain_freq_bias": 1.2222222222222223,
-        "gust_mae_kmh": 8.590526675786593,
-        "gust_bias_kmh": -0.7492134062927496
+        "ets_rain_2mm": 0.1967383310766405,
+        "ets_heavy_10mm": 0.10633768886140217,
+        "rain_freq_bias": 1.2482758620689656,
+        "gust_mae_kmh": 8.498221614227086,
+        "gust_bias_kmh": -0.9292749658002737
       },
       "season": {
         "blocks": 740,
         "days": 185,
-        "ets_rain_2mm": 0.23647254332621118,
-        "ets_heavy_10mm": -0.0071289695398574215,
-        "rain_freq_bias": 1.3406593406593406,
-        "gust_mae_kmh": 9.19837837837838,
-        "gust_bias_kmh": 1.3313513513513515
+        "ets_rain_2mm": 0.24605196128374934,
+        "ets_heavy_10mm": -0.0018050541516245488,
+        "rain_freq_bias": 1.3333333333333333,
+        "gust_mae_kmh": 8.795135135135135,
+        "gust_bias_kmh": 0.8418918918918918
+      }
+    },
+    {
+      "model": "gem_seamless",
+      "name": "Canada GEM",
+      "score": 6.725,
+      "overall": {
+        "blocks": 2924,
+        "days": 731,
+        "ets_rain_2mm": 0.17619368802083069,
+        "ets_heavy_10mm": 0.07516578308922635,
+        "rain_freq_bias": 0.9126436781609195,
+        "gust_mae_kmh": 6.277428180574556,
+        "gust_bias_kmh": -3.238987688098495
+      },
+      "season": {
+        "blocks": 740,
+        "days": 185,
+        "ets_rain_2mm": 0.2125565309922852,
+        "ets_heavy_10mm": -0.0032537960954446858,
+        "rain_freq_bias": 1.1666666666666667,
+        "gust_mae_kmh": 5.210270270270271,
+        "gust_bias_kmh": -4.133783783783784
+      }
+    },
+    {
+      "model": "cma_grapes_global",
+      "name": "CMA GRAPES",
+      "score": 7.05,
+      "overall": {
+        "blocks": 2712,
+        "days": 678,
+        "ets_rain_2mm": 0.15468654184679312,
+        "ets_heavy_10mm": 0.08675439851237306,
+        "rain_freq_bias": 1.7304582210242587,
+        "gust_mae_kmh": 6.852876106194691,
+        "gust_bias_kmh": 5.442846607669616
+      },
+      "season": {
+        "blocks": 726,
+        "days": 182,
+        "ets_rain_2mm": 0.22502134927412468,
+        "ets_heavy_10mm": -0.002366863905325444,
+        "rain_freq_bias": 1.0833333333333333,
+        "gust_mae_kmh": 5.897658402203857,
+        "gust_bias_kmh": 4.958264462809917
       }
     },
     {
       "model": "jma_seamless",
       "name": "JMA GSM",
-      "score": 8.0,
+      "score": 7.625,
       "overall": {
         "blocks": 2924,
         "days": 731,
-        "ets_rain_2mm": 0.17014332340002838,
-        "ets_heavy_10mm": 0.04091736057658666,
-        "rain_freq_bias": 2.361111111111111,
+        "ets_rain_2mm": 0.17051800280563206,
+        "ets_heavy_10mm": 0.040386345755108605,
+        "rain_freq_bias": 2.3586206896551722,
         "gust_mae_kmh": null,
         "gust_bias_kmh": null
       },
       "season": {
         "blocks": 740,
         "days": 185,
-        "ets_rain_2mm": 0.25091984578279314,
-        "ets_heavy_10mm": -0.002257336343115124,
-        "rain_freq_bias": 1.4725274725274726,
+        "ets_rain_2mm": 0.3209041731066461,
+        "ets_heavy_10mm": 0.0,
+        "rain_freq_bias": 1.1666666666666667,
         "gust_mae_kmh": null,
         "gust_bias_kmh": null
       }
@@ -212,15 +212,15 @@
   ],
   "skipped": {},
   "period": [
-    "2024-10-25",
-    "2026-10-25"
+    "2024-11-25",
+    "2026-11-25"
   ],
   "season_months": [
-    10,
+    1,
     11,
     12
   ],
   "truth": "ERA5 reanalysis (Open-Meteo archive)",
   "method": "6-hour blocks; ETS for rain >=2 mm and >=10 mm, MAE of max gust; rank-weighted 35/25/40, half full period, half current season",
-  "computed_at": "2026-11-01T23:28:11Z"
+  "computed_at": "2026-12-02T16:02:01Z"
 }
